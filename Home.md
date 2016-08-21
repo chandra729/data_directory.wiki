@@ -1,8 +1,8 @@
-                                              The Fall of Freddie the Leaf
-                                    [A Story of Life for All Ages](http://goo.gl/HsxFWr)
+                                        The Fall of Freddie the Leaf
+                                        A Story of Life for All Ages
                                               by Leo Buscalgia
 
-Spring had passed. So had Summer. Freddie, [the leaf](http://goo.gl/zxwavm), had grown large. His midsection was wide and strong, and his five extensions were firm and pointed. He had first appeared in Spring as a small sprout on a rather large branch near the top of a [tall tree](http://goo.gl/DCxDeZ).
+[Spring had passed.](http://goo.gl/HsxFWr) So had Summer. Freddie, [the leaf](http://goo.gl/zxwavm), had grown large. His midsection was wide and strong, and his five extensions were firm and pointed. He had first appeared in Spring as a small sprout on a rather large branch near the top of a [tall tree](http://goo.gl/DCxDeZ).
 Freddie was surrounded by hundreds of other leaves just like himself, or so it seemed. Soon he discovered that no two leaves were alike, even though they were on the same tree. Alfred was the [leaf](http://goo.gl/QKYCCp) next to him. Ben was the leaf on his right side, and Clare was the lovely leaf overhead. They had all grown up together. They had learned to dance in the Spring breezes, bask lazily in the Summer sun and wash off in the cooling [rains](http://goo.gl/lFDs5z).
 But it was Daniel who was Freddie’s best friend. He was the [largest leaf](http://goo.gl/NBy0H2
 ) on the limb and seemed to have been there before anyone else. It appeared to Freddie that Daniel was also the wisest among them. It was Daniel who told them that they were part of a tree. It was Daniel who explained that they were growing in a public park. It was [Daniel who told](http://goo.gl/X84OSD) them that the tree had strong roots which were hidden in the ground below. He explained about the birds who came to sit on their branch and sing morning songs. He explained about the sun, the moon, the stars, and the seasons.
