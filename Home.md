@@ -1,5 +1,5 @@
-                                     [The Fall of Freddie the Leaf](http://goo.gl/HsxFWr)
-                                         A Story of Life for All Ages
+                                              The Fall of Freddie the Leaf
+                                    [A Story of Life for All Ages](http://goo.gl/HsxFWr)
                                               by Leo Buscalgia
 
 Spring had passed. So had Summer. Freddie, [the leaf](http://goo.gl/zxwavm), had grown large. His midsection was wide and strong, and his five extensions were firm and pointed. He had first appeared in Spring as a small sprout on a rather large branch near the top of a [tall tree](http://goo.gl/DCxDeZ).
